@@ -48,15 +48,17 @@ or use any other number (e.g., `/show top 5 list`).
 
 ### Giving tokens
 
-Give one token: 
+#### Give one token
+
+Write `/give` followed by a space ` ` followed by someone's user name such as `@Barack.Obama`. Rocket.Chat can automatically complete someone's user name as you type it.
 
 ![Example of giving one token](https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/:give%20%40user.png)
 
-Give multiple tokens: 
+#### Give multiple tokens
+
+Write a number between `/give` and `@user_name`. The number of tokens can be a number such as `3` or `three` or the keyword `all`, which gives all your remaining tokens.
 
 ![Example of giving multiple tokens](https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/:give%203%20%40user.png)
-
-(The number of tokens can be a number such as `3` or `three` or the keyword `all`, which gives all your remaining tokens.)
 
 If you don't have any more tokens to give, then the bot will respond with an error message:
 
@@ -64,11 +66,11 @@ If you don't have any more tokens to give, then the bot will respond with an err
 
 ### Revoking tokens
 
-Revoke one token: 
+The `/revoke` command has the same syntax as the `/give` command. You can revoke one token using
 
 ![Example of revoking one token](https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/:revoke%20%40user.png)
 
-Revoke multiple tokens: 
+You can also revoke multiple tokens by putting a number between `/revoke` and `@user`:
 
 ![Example of revoking multiple tokens](https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/:revoke%20all%20%40user.png)
 
@@ -78,11 +80,11 @@ If you try to revoke tokens from someone who does not currently hold any tokens 
 
 ### Status
 
-Status of yourself: 
+Get the status of yourself using `/status`:
 
 ![Status of oneself](https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/:status.png)
 
-Status of someone else:
+Get the status of someone else using `/status @user`:
 
 ![Status of someone else](https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/:status%20%40user.png)
 
@@ -93,5 +95,7 @@ Show the leaderboard of the top 10 people who currently hold the most tokens giv
 ![Leaderboard example](https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/:leaderboard.png)
 
 Control the size of the leaderboard:
+
+Want to show a larger or smaller leaderboard? Enter a command like the following:
 
 ![Example of show top n list](https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/:show%20top%203%20list.png)
