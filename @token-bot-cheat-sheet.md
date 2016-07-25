@@ -68,7 +68,7 @@ If you don't have any more tokens to give, then the bot will respond with an err
 
 ### Revoking tokens
 
-The `/revoke` command has the same syntax as the `/give` command. 
+The `/revoke` command has the same syntax as the `/give` command. Just replace `/give` by `/revoke`.
 
 #### Revoke one token
 
