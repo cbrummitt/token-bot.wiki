@@ -60,19 +60,25 @@ Write a number between `/give` and `@user_name`. The number of tokens can be a n
 
 ![Example of giving multiple tokens](https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/:give%203%20%40user.png)
 
+#### Trying to `/give` but you don't have any tokens left
+
 If you don't have any more tokens to give, then the bot will respond with an error message:
 
 ![Error message for giving tokens when you do not have any tokens to give](https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/give%20-%20error%20for%20do%20not%20have%20any%20tokens%20left.png)
 
 ### Revoking tokens
 
-The `/revoke` command has the same syntax as the `/give` command. You can revoke one token using
+The `/revoke` command has the same syntax as the `/give` command. 
+
+#### Revoke one token
 
 ![Example of revoking one token](https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/:revoke%20%40user.png)
 
-You can also revoke multiple tokens by putting a number between `/revoke` and `@user`:
+#### Revoke multiple tokens
 
 ![Example of revoking multiple tokens](https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/:revoke%20all%20%40user.png)
+
+#### Trying to `/revoke` from someone who does not have any tokens from you
 
 If you try to revoke tokens from someone who does not currently hold any tokens given by you, then the bot responds with an error message:
 
