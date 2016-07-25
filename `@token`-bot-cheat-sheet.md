@@ -1,4 +1,4 @@
-# `@token` bot cheat sheet
+# The main commands
 
 Enter commands in any public channel or in a private message to the bot named `@token`. The basic commands are: 
 + `/give @user` gives one token to `@user`
