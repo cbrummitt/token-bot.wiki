@@ -1,1 +1,1 @@
-This bot is used the [Adansonia project](https://adansonia.net/), an academic research study on entrepreneurship and social networks.
+This bot was made for the [Adansonia project](https://adansonia.net/), an academic research study on entrepreneurship and social networks.
