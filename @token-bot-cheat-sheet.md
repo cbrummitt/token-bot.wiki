@@ -52,7 +52,8 @@ or use any other number (e.g., `/show top 5 list`).
 
 Write `/give` followed by a space ` ` followed by someone's user name such as `@Barack.Obama`. Rocket.Chat can automatically complete someone's user name as you type it.
 
-![Example of giving one token](https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/:give%20%40user.png)
+![Example of giving one token](https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/:give%20%40user.png =30x)
+<img src="https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/:give%20%40user.png" alt="Example of giving one token" style="width: 10px;"/>
 
 #### Give multiple tokens
 
