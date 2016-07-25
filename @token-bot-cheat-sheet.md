@@ -19,7 +19,7 @@ Enter each command either
 
 A channel in Rocket.Chat is **public** if its name in the list of `CHANNELS` looks like `#channel-name` (_not_ :lock:`channel-name`):
 
-![Example of public and private channels](https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/public-private-channels.png)
+![Example of public and private channels](https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/public-private-channels-marked.png)
 
 The bot will respond 
 * in the **same channel** for the commands `/give @user` and `/revoke @user`; and
