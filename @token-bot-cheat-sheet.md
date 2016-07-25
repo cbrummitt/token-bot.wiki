@@ -40,7 +40,7 @@ All commands begin with a forward slash `/`. (The `/` tells the bot _listen up!_
 
 ### Change the size of the leaderboard 
 
-The `/leaderboard` command shows the 10 users with the most tokens given by other people. You can also show the top 20 users:
+The `/leaderboard` command shows the 10 users with the most tokens given by other people. You can change the size of the leaderboard using the command `/show top n list` where `n` is a number:
 
 | Advanced command            | What the bot does           | 
 | :---------------- |:-------------| 
