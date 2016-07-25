@@ -4,12 +4,12 @@
 
 | Command            | What the bot does           | 
 | :---------------- |:-------------| 
-| `/give @user`      | gives one of your tokens to `@user` |
-| `/revoke @user`      | revokes one token from `@user`      | 
-| `/status` | shows the status of your tokens |   
-| `/status @user` | shows the status of someone else's tokens |
-| `/leaderboard` | shows a list of who currently holds the most tokens from other people |
-| `/who has tokens to give` | shows a list of who has tokens available to give to others |
+| `/give @user`      | **gives** one of your tokens to `@user` | 
+| `/revoke @user`      | **revokes** one token from `@user`      | 
+| `/status` | shows the **status** of **your** tokens (given and received) | 
+| `/status @user` | shows the **status** of someone else's tokens (given and received) | 
+| `/leaderboard` | lists **who holds the most tokens** from other people | 
+| `/who has tokens to give` | list **who has tokens available** to give to others | 
 
 ### Where do I give the bot commands?
 
