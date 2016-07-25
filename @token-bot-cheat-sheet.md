@@ -17,7 +17,7 @@ Enter each command either
 * in any **public channel**
 * or in a **direct message** to the bot `@token`.
 
-A channel in Rocket.Chat is **public** if its name in the list of `CHANNELS` looks like `#channel-name` (_not_ :lock:`channel-name`). 
+A channel in Rocket.Chat is **public** if its name in the list of `CHANNELS` looks like `#channel-name` (_not_ :lock:`channel-name`):
 
 ![Example of public and private channels](https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/public-private-channels.png)
 
