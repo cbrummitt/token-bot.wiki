@@ -1,6 +1,6 @@
 # How to use the `@token` bot
 
-## The basic commands
+## Basic commands
 
 | Command            | What the bot does           | 
 | :---------------- |:-------------| 
