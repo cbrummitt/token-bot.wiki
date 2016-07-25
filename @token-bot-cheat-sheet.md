@@ -23,7 +23,7 @@ The bot will respond
 
 ### How do I write a command? 
 
-All commands begin with a forward slash `/`. (The `/` tells the bot _listen up!_.)
+All commands begin with a forward slash `/`. (The `/` tells the bot _listen up!_)
 
 (**Pro tip**: If you write the command in a direct message to `/@token`, then the bot is already listening, so the `/` is optional!)
 
