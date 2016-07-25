@@ -17,6 +17,10 @@ Enter each command either
 * in any **public channel** (listed under `CHANNELS` in Rocket.Chat)
 * or in a **direct message** to the bot `@token`.
 
+The bot will respond 
+* in the same channel for `/give` and `/revoke` commands
+* in a direct message for `/status`, `/leaderboard`, and `/who has tokens to give` commands (because these contain many mentions of other users).
+
 ### How do I write a command? 
 
 All commands begin with a forward slash `/`. The `/` tells the bot _listen up, I'm about to tell you to do something_.
