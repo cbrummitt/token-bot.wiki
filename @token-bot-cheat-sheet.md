@@ -18,8 +18,8 @@ Enter each command either
 * or in a **direct message** to the bot `@token`.
 
 The bot will respond 
-* in the **same channel** for `/give` and `/revoke` commands
-* in a **direct message** for `/status`, `/leaderboard`, and `/who has tokens to give` commands. (Because these commands contain many mentions of other users, the bot responds privately so that other users are not overwhelmed with notifications.)
+* in the **same channel** for the commands `/give @user` and `/revoke @user`; and
+* in a **direct message** for the commands `/status`, `/leaderboard`, and `/who has tokens to give`. (Because these commands contain many mentions of other users, the bot responds privately so that other users are not overwhelmed with notifications.)
 
 ### How do I write a command? 
 
