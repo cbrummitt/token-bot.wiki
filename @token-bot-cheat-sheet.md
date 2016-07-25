@@ -31,18 +31,22 @@ All commands begin with a forward slash `/`. (The `/` tells the bot _listen up!_
 
 ### Giving and revoking multiple tokens at a time
 
-* `/give 2 @user` _gives two tokens to `@user`_
-* `/revoke five @user` _revokes five tokens from `@user`_
-* `/give all @user` _gives all your remaining tokens to `@user`_
-* `/revoke all @user` _revokes all of your tokens that `@user` currently holds_
+| Advanced command            | What the bot does           | 
+| :---------------- |:-------------| 
+| `/give 2 @user` | gives two tokens to `@user` |
+| `/revoke five @user` | revokes five tokens from `@user` |
+| `/give all @user` | gives all your remaining tokens to `@user` |
+| `/revoke all @user` | revokes all of your tokens that `@user` currently holds |
 
 ### Change the size of the leaderboard 
 
-The `/leaderboard` command shows the 10 users with the most tokens given by other people. To show the top 20 users, write
+The `/leaderboard` command shows the 10 users with the most tokens given by other people. You can also show the top 20 users:
 
-    /show top 20 list
+| Advanced command            | What the bot does           | 
+| :---------------- |:-------------| 
+| `/show top 20 list` | shows the top 20 users with the most tokens given by others |
 
-or use any other number (e.g., `/show top 5 list`).
+(You can write any number instead of 20.)
 
 ## Examples
 
