@@ -1,0 +1,1 @@
+This bot is used the [Adansonia project](https://adansonia.net/), an academic research study on entrepreneurship and social networks.
