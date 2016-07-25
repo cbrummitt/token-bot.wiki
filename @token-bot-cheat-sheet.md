@@ -18,20 +18,16 @@ Enter each command either
 * or in a **direct message** to the bot `@token`.
 
 The bot will respond 
-* in the same channel for `/give` and `/revoke` commands
-* in a direct message for `/status`, `/leaderboard`, and `/who has tokens to give` commands (because these contain many mentions of other users).
+* in the **same channel** for `/give` and `/revoke` commands
+* in a **direct message** for `/status`, `/leaderboard`, and `/who has tokens to give` commands. (Because these commands contain many mentions of other users, the bot responds privately so that other users are not overwhelmed with notifications.)
 
 ### How do I write a command? 
 
-All commands begin with a forward slash `/`. The `/` tells the bot _listen up, I'm about to tell you to do something_.
+All commands begin with a forward slash `/`. (The `/` tells the bot _listen up!_.)
 
 (**Pro tip**: If you write the command in a direct message to `/@token`, then the bot is already listening, so the `/` is optional!)
 
-## Examples
-
-TODO: Add screenshots of examples
-
-## More advanced commands
+## Advanced commands
 
 ### Giving and revoking multiple tokens at a time
 
@@ -47,3 +43,55 @@ The leaderboard shows the 10 users with the most tokens given by other people. T
     /show top 20 list
 
 or use any other number (e.g., `/show top 5 list`).
+
+## Examples
+
+### Giving tokens
+
+Give one token: 
+
+![Example of giving one token](https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/:give%20%40user.png)
+
+Give multiple tokens: 
+
+![Example of giving multiple tokens](https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/:give%203%20%40user.png)
+
+(The number of tokens can be a number such as `3` or `three` or the keyword `all`, which gives all your remaining tokens.)
+
+If you don't have any more tokens to give, then the bot will respond with an error message:
+
+![Error message for giving tokens when you do not have any tokens to give](https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/give%20-%20error%20for%20do%20not%20have%20any%20tokens%20left.png)
+
+### Revoking tokens
+
+Revoke one token: 
+
+![Example of revoking one token](https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/:revoke%20%40user.png)
+
+Revoke multiple tokens: 
+
+![Example of revoking multiple tokens](https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/:revoke%20all%20%40user.png)
+
+If you try to revoke tokens from someone who does not currently hold any tokens given by you, then the bot responds with an error message:
+
+![Error message for revoking tokens when that person does not currently hold any tokens given by you](https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/revoke%20-%20error%20message%20for%20none%20given.png)
+
+### Status
+
+Status of yourself: 
+
+![Status of oneself](https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/:status.png)
+
+Status of someone else:
+
+![Status of someone else](https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/:status%20%40user.png)
+
+### Leaderboard
+
+Show the leaderboard of the top 10 people who currently hold the most tokens given by others:
+
+![Leaderboard example](https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/:leaderboard.png)
+
+Control the size of the leaderboard:
+
+![Example of show top n list](https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/:show%20top%203%20list.png)
