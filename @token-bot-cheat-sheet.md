@@ -14,8 +14,11 @@
 ### Where do I give the bot commands?
 
 Enter each command either
-* in any **public channel** (listed under `CHANNELS` in Rocket.Chat)
+* in any **public channel**
 * or in a **direct message** to the bot `@token`.
+
+A channel in Rocket.Chat is **public** if its name in the list of `CHANNELS` looks like `#channel-name` (_not_ :lock:`channel-name`). 
+![Example of public and private channels](https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/public-private-channels.png)
 
 The bot will respond 
 * in the **same channel** for the commands `/give @user` and `/revoke @user`; and
@@ -26,6 +29,10 @@ The bot will respond
 All commands begin with a forward slash `/`. The `/` tells the bot _listen up!_
 
 **Pro tip:** If you write the command in a direct message to `/@token` rather than in a public channel, then the bot is already listening, so the `/` is optional. For example, in a direct message you can write `status` or `/status`; in a public channel you must write `/status`.
+
+### If I give or revoke a token, does the recipient get notified?
+
+Only if you do the command in a public channel.
 
 ## Advanced commands
 
