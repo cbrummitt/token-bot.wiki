@@ -21,9 +21,9 @@ A channel in Rocket.Chat is **public** if its name in the list of `CHANNELS` loo
 
 ![Example of public and private channels](https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/public-private-channels-marked.png)
 
-The bot will respond 
-* in the **same channel** for the commands `/give @user` and `/revoke @user`; and
-* in a **direct message** for the commands `/status`, `/leaderboard`, and `/who has tokens to give`. (Because these commands contain many mentions of other users, the bot responds privately so that other users are not overwhelmed with notifications.)
+### Where does the bot respond to my command? 
+* In the **same channel** for the commands `/give @user` and `/revoke @user`; and
+* In a **direct message** for the commands `/status`, `/leaderboard`, and `/who has tokens to give`. (Because these commands contain many mentions of other users, the bot responds privately so that other users are not overwhelmed with notifications.)
 
 ### How do I write a command? 
 
