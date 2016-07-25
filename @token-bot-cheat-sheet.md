@@ -25,7 +25,7 @@ The bot will respond
 
 All commands begin with a forward slash `/`. (The `/` tells the bot _listen up!_)
 
-(**Pro tip**: If you write the command in a direct message to `/@token`, then the bot is already listening, so the `/` is optional!)
+**Pro tip:** If you write the command in a direct message to `/@token` rather than in a public channel, then the bot is already listening, so the `/` is optional!
 
 ## Advanced commands
 
