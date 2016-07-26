@@ -112,7 +112,7 @@ Show the leaderboard of the top 10 people who currently hold the most tokens giv
 
 ![Leaderboard example](https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/:leaderboard.png)
 
-Control the size of the leaderboard:
+#### Control the size of the leaderboard
 
 Want to show a larger or smaller leaderboard? Enter a command like the following:
 
