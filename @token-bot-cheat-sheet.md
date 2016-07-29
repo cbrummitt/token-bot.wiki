@@ -23,7 +23,7 @@ A channel in Rocket.Chat is **public** if its name in the list of `CHANNELS` loo
 
 <img src="https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/public-private-channels-marked.png" alt="Example of public and private channels" width="500" >
 
-<img src="https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/direct-message-marked.png" alt="Example of direct message with the token bot" width="390" >
+<img src="https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/direct-message-marked.png" alt="Example of direct message with the token bot" width="450" >
 
 ### Where does the bot respond to my command? 
 * In the **same channel** for the commands `/give @user` and `/revoke @user`; and
