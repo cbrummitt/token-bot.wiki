@@ -2,7 +2,7 @@
 
 ## Basic commands
 
-In the commands below, replace `@user` by the user name of someone, such as `@Barack-O`.
+In the commands below, replace `@user` by the user name of someone, such as `@Barack.Obama`.
 
 | Command            | What the bot does           | 
 | :---------------- |:-------------| 
@@ -21,7 +21,7 @@ Enter each command either
 
 A channel in Rocket.Chat is **public** if its name in the list of `CHANNELS` looks like `#channel-name`:
 
-![Example of public and private channels](https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/public-private-channels-marked.png)
+<img src="https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/public-private-channels-marked.png" alt="Example of public and private channels" width="500" >
 
 ### Where does the bot respond to my command? 
 * In the **same channel** for the commands `/give @user` and `/revoke @user`; and
@@ -66,19 +66,19 @@ The `/leaderboard` command shows the 10 users with the most tokens given by othe
 
 Write `/give` followed by a space ` ` followed by someone's user name such as `@Barack.Obama`. Rocket.Chat can automatically complete someone's user name as you type it.
 
-![Example of giving one token](https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/:give%20%40user.png)
+<img src="https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/:give%20%40user.png" alt="Example of giving one token" width="800" >
 
 #### Give multiple tokens
 
 Write a number between `/give` and `@user_name`. The number of tokens can be a number such as `3` or `three` or the keyword `all`, which gives all your remaining tokens.
 
-![Example of giving multiple tokens](https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/:give%203%20%40user.png)
+<img src="https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/:give%203%20%40user.png" alt="Example of giving multiple tokens" width="800">
 
 #### Trying to `/give` but you don't have any tokens left
 
 If you don't have any more tokens to give, then the bot will respond with an error message:
 
-![Error message for giving tokens when you do not have any tokens to give](https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/give%20-%20error%20for%20do%20not%20have%20any%20tokens%20left.png)
+<img src="https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/give%20-%20error%20for%20do%20not%20have%20any%20tokens%20left.png" alt="Error message for giving tokens when you do not have any tokens to give" width="800">
 
 ### Revoking tokens
 
@@ -86,36 +86,36 @@ The `/revoke` command has the same syntax as the `/give` command. Just replace `
 
 #### Revoke one token
 
-![Example of revoking one token](https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/:revoke%20%40user.png)
+<img src="https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/:revoke%20%40user.png" alt="Example of revoking one token" width="800">
 
 #### Revoke multiple tokens
 
-![Example of revoking multiple tokens](https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/:revoke%20all%20%40user.png)
+<img src="https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/:revoke%20all%20%40user.png" alt="Example of revoking multiple tokens" width="800">
 
 #### Trying to `/revoke` from someone who does not have any tokens from you
 
 If you try to revoke tokens from someone who does not currently hold any tokens given by you, then the bot responds with an error message:
 
-![Error message for revoking tokens when that person does not currently hold any tokens given by you](https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/revoke%20-%20error%20message%20for%20none%20given.png)
+<img src="https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/revoke%20-%20error%20message%20for%20none%20given.png" alt="Error message for revoking tokens when that person does not currently hold any tokens given by you" width="800">
 
 ### Status
 
 Get the status of yourself using `/status`:
 
-![Status of oneself](https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/:status.png)
+<img src="https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/:status.png" alt="Status of oneself" width="800">
 
 Get the status of someone else using `/status @user`:
 
-![Status of someone else](https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/:status%20%40user.png)
+<img src="https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/:status%20%40user.png" alt="Status of someone else" width="800">
 
 ### Leaderboard
 
 Show the leaderboard of the top 10 people who currently hold the most tokens given by others:
 
-![Leaderboard example](https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/:leaderboard.png)
+<img src="https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/:leaderboard.png" alt="Leaderboard example" width="500">
 
 #### Control the size of the leaderboard
 
 Want to show a larger or smaller leaderboard? Enter a command like the following:
 
-![Example of show top n list](https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/:show%20top%203%20list.png)
+<img src="https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/:show%20top%203%20list.png" alt="Example of show top n list" width="500">
