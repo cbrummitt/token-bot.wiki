@@ -2,6 +2,8 @@
 
 ## Basic commands
 
+In the commands below, replace `@user` by the user name of someone, such as `@Barack-O`.
+
 | Command            | What the bot does           | 
 | :---------------- |:-------------| 
 | `/give @user`      | **gives** one of your tokens to `@user` | 
